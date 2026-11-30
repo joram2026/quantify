@@ -1117,7 +1117,7 @@ export default function AuthPage({ onSuccess, path, navigate }: AuthPageProps) {
       >
         <a
           id="auth-floating-support-btn"
-          href="https://t.me/+x6f3Dz6eySkwOTNk"
+          href="https://services.zangi.com/dl/conversation/2126299843"
           target="_blank"
           rel="noopener noreferrer"
           onClick={(e) => {
@@ -1126,8 +1126,8 @@ export default function AuthPage({ onSuccess, path, navigate }: AuthPageProps) {
             }
           }}
           className="relative flex items-center justify-center w-12 h-12 rounded-full bg-gradient-to-tr from-emerald-500 via-emerald-400 to-teal-300 text-slate-950 shadow-xl shadow-emerald-500/30 border-2 border-white/90 focus:outline-none group active:shadow-inner"
-          title="Community & Support (Telegram Group)"
-          aria-label="Open Telegram Community Group"
+          title="Customer Support (Zangi)"
+          aria-label="Open Zangi Customer Support"
         >
           {/* Live Online Status Dot */}
           <span className="absolute top-0 right-0 flex h-3.5 w-3.5 -mt-0.5 -mr-0.5 pointer-events-none">

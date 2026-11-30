@@ -91,7 +91,7 @@ const SUBPAGE_META: Record<ProfileSubPage, { title: string; subtitle: string }> 
   },
   support: {
     title: 'Customer Support',
-    subtitle: 'Official Zangi desk and Telegram trader community',
+    subtitle: 'Official Zangi support desk (24/7)',
   },
   mobile_app: {
     title: 'Mobile App',
@@ -1497,7 +1497,7 @@ export default function ProfileView({ user, onBack }: ProfileViewProps) {
                             Customer Support
                           </p>
                           <p className="text-[11px] sm:text-xs text-slate-500 truncate">
-                            Zangi Desk · Telegram Community
+                            Zangi Official Support Desk
                           </p>
                         </div>
                       </div>

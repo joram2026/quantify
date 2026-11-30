@@ -6174,7 +6174,7 @@ export default function StandardUserDashboard({
               onOpenProfile();
             }}
             className="relative flex items-center justify-center w-13 h-13 rounded-full bg-gradient-to-tr from-[#ff444f] via-rose-500 to-red-400 text-white shadow-xl shadow-[#ff444f]/40 border-2 border-white focus:outline-none group active:shadow-inner cursor-pointer"
-            title="Customer Support (Zangi & Telegram)"
+            title="Customer Support (Zangi)"
             aria-label="Open Customer Support"
           >
             {/* Live Online Status Dot */}
