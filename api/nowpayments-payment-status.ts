@@ -1,8 +1,7 @@
-import appletConfig from '../firebase-applet-config.json';
 const NOWPAYMENTS_API_KEY = process.env.NOWPAYMENTS_API_KEY || 'QHTGD9P-HQJMHNW-MAXJ731-GFGFR0M';
-const FIREBASE_PROJECT_ID = process.env.FIREBASE_PROJECT_ID || appletConfig.projectId;
-const FIREBASE_DATABASE_ID = process.env.FIREBASE_FIRESTORE_DATABASE_ID || appletConfig.firestoreDatabaseId;
-const FIREBASE_API_KEY = process.env.FIREBASE_API_KEY || appletConfig.apiKey;
+const FIREBASE_PROJECT_ID = process.env.FIREBASE_PROJECT_ID || 'shoryt-b1590';
+const FIREBASE_DATABASE_ID = process.env.FIREBASE_FIRESTORE_DATABASE_ID || 'ai-studio-quantif-4cfaad1d-d219-48b1-a9e8-3b7366348a0c';
+const FIREBASE_API_KEY = process.env.FIREBASE_API_KEY || 'AIzaSyDVaqikYl2R_BREqys3oef06XORObEtc88';
 
 let cachedBotToken: string | null = null;
 let botTokenExpiry = 0;
