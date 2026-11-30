@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="lpBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff4d5a" />
+      <stop offset="55%" stop-color="#ee2d3e" />
+      <stop offset="100%" stop-color="#c2182b" />
+    </linearGradient>
+    <linearGradient id="lpSheen" x1="0%" y1="0%" x2="80%" y2="80%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.22" />
+      <stop offset="55%" stop-color="#ffffff" stop-opacity="0.03" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </linearGradient>
+    <clipPath id="lpSquircle">
+      <rect width="512" height="512" rx="116" />
+    </clipPath>
+  </defs>
+
+  <!-- Signature Crimson Squircle Surface -->
+  <g clip-path="url(#lpSquircle)">
+    <rect width="512" height="512" fill="url(#lpBg)" />
+    <!-- Subtle architectural top-left light sweep -->
+    <path d="M 0 0 L 512 0 L 512 190 C 360 240 160 220 0 320 Z" fill="url(#lpSheen)" />
+    <rect
+      x="6"
+      y="6"
+      width="500"
+      height="500"
+      rx="110"
+      fill="none"
+      stroke="#ffffff"
+      stroke-opacity="0.16"
+      stroke-width="4"
+    />
+
+    <!-- LONGPAY Geometric LP Monogram & Forward-Pay Velocity Sign -->
+    <!-- Bold L Anchor + Slanted Payment Rail -->
+    <path
+      d="M 112 134 C 112 121.8 121.8 112 134 112 L 164 112 C 176.2 112 186 121.8 186 134 L 186 326 L 348 326 C 355.5 326 360.6 333.5 357.8 340.5 L 337.2 391.5 C 335.4 396.6 330.5 400 325 400 L 134 400 C 121.8 400 112 390.2 112 378 Z"
+      fill="#ffffff"
+    />
+
+    <!-- Interlocking P / Forward Liquidity Loop -->
+    <path
+      fill-rule="evenodd"
+      d="M 216 132 C 216 121 225 112 236 112 L 314 112 C 365 112 402 147 402 202 C 402 257 365 292 314 292 L 236 292 C 225 292 216 283 216 272 Z M 276 168 L 276 236 L 310 236 C 331 236 344 223 344 202 C 344 181 331 168 310 168 Z"
+      fill="#ffffff"
+    />
+
+    <!-- Forward Instant-Pay Velocity Accent -->
+    <path
+      d="M 380 326 L 404 326 C 410 326 414 332 411.8 337.6 L 389.8 392.4 C 388.2 396.9 383.9 400 379 400 L 355 400 C 349 400 345 394 347.2 388.4 L 369.2 333.6 C 370.8 329.1 375.1 326 380 326 Z"
+      fill="#ffffff"
+      fill-opacity="0.84"
+    />
+  </g>
+</svg>
