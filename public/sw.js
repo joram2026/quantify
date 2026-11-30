@@ -37,8 +37,12 @@ self.addEventListener('activate', (event) => {
 
 // Fetch Event (Network-First, falling back to Cache)
 self.addEventListener('fetch', (event) => {
-  // Let browser handle non-GET or cross-origin / Firebase API requests dynamically
-  if (event.request.method !== 'GET' || !event.request.url.startsWith(self.location.origin)) {
+  // Let browser handle non-GET, API routes, or cross-origin requests dynamically
+  if (
+    event.request.method !== 'GET' ||
+    !event.request.url.startsWith(self.location.origin) ||
+    new URL(event.request.url).pathname.startsWith('/api/')
+  ) {
     return;
   }
 

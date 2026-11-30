@@ -1,11 +1,21 @@
 {
+  "framework": "vite",
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
   "cleanUrls": true,
+  "headers": [
+    {
+      "source": "/sw.js",
+      "headers": [
+        { "key": "Cache-Control", "value": "no-cache, no-store, must-revalidate" }
+      ]
+    }
+  ],
   "rewrites": [
     { "source": "/api/nowpayments/create-payment", "destination": "/api/nowpayments-create-payment" },
     { "source": "/api/nowpayments/webhook", "destination": "/api/nowpayments-webhook" },
     { "source": "/api/nowpayments/payment-status", "destination": "/api/nowpayments-payment-status" },
     { "source": "/api/nowpayments/mark-failed", "destination": "/api/nowpayments-mark-failed" },
-    { "source": "/api/(.*)", "destination": "/api/$1" },
-    { "source": "/(.*)", "destination": "/index.html" }
+    { "source": "/((?!api/).*)", "destination": "/index.html" }
   ]
 }

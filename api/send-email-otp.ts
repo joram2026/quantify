@@ -53,22 +53,23 @@ export default async function handler(req: any, res: any) {
       });
 
       await transporter.sendMail({
-        from: process.env.SMTP_FROM || `"Akuna Capital Security" <security@akunacpt.site>`,
+        from: process.env.SMTP_FROM || `"LONGPAY Security" <security@longpay.app>`,
+        replyTo: process.env.SMTP_REPLY_TO || undefined,
         to: email,
-        subject: `Your Akuna Capital Verification Code: ${code}`,
-        text: `Hello ${displayName},\n\nYour 6-digit email verification code is: ${code}\n\nThis passcode expires in 10 minutes.\n\nBest regards,\nAkuna Capital Security Team`,
+        subject: `Your LONGPAY Verification Code: ${code}`,
+        text: `Hello ${displayName},\n\nYour 6-digit email verification code is: ${code}\n\nThis passcode expires in 10 minutes.\n\nBest regards,\nLONGPAY Security Team`,
         html: `
           <div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; max-width: 520px; margin: 0 auto; padding: 32px 20px; background-color: #091420; color: #ffffff;">
             <div style="text-align: center; margin-bottom: 24px;">
-              <span style="font-size: 20px; font-weight: 900; letter-spacing: 2px; color: #ffffff; text-transform: uppercase;">AKUNA CAPITAL</span>
-              <p style="color: #94a3b8; font-size: 11px; margin-top: 6px; font-weight: 500;">Official Identity Verification Service • akunacpt.site</p>
+              <span style="font-size: 20px; font-weight: 900; letter-spacing: 2px; color: #ffffff; text-transform: uppercase;">LONGPAY</span>
+              <p style="color: #94a3b8; font-size: 11px; margin-top: 6px; font-weight: 500;">Official Identity Verification Service</p>
             </div>
 
             <div style="background-color: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 28px 24px; color: #0f172a;">
               <h2 style="font-size: 18px; font-weight: 800; color: #0f172a; margin-top: 0; margin-bottom: 12px;">Verify your email address</h2>
               <p style="font-size: 14px; line-height: 1.6; color: #334155; margin-bottom: 20px;">
                 Hello <strong>${displayName}</strong>,<br>
-                Thank you for joining Akuna Capital. To complete your account verification and protect your identity, please enter this one-time passcode:
+                Thank you for joining LONGPAY. To complete your account verification and protect your identity, please enter this one-time passcode:
               </p>
 
               <div style="text-align: center; margin: 24px 0; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px; padding: 18px;">
@@ -86,7 +87,7 @@ export default async function handler(req: any, res: any) {
             </div>
 
             <div style="text-align: center; margin-top: 24px; font-size: 10px; color: #64748b;">
-              © ${new Date().getFullYear()} Akuna Capital (akunacpt.site). All rights reserved. Automated security notification.
+              © ${new Date().getFullYear()} LONGPAY. All rights reserved. Automated security notification.
             </div>
           </div>
         `,
